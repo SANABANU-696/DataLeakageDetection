@@ -14,4 +14,4 @@ To analyze data and identify suspicious patterns that may indicate sensitive inf
 - Git and GitHub
 
 ## Project Status
-Currently in the initial development stage.
+Completed – Implemented sensitive data detection, ML-based classification, risk assessment, scan history, dashboard analytics, and PDF report generation.
