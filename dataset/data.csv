@@ -1,0 +1,32 @@
+
+text,label
+"Please contact me at sana@example.com",Sensitive
+"My mobile number is 9876543210",Sensitive
+"Send the report to john@gmail.com",Sensitive
+"My account number is 123456789012",Sensitive
+"The meeting is scheduled for tomorrow",Non-Sensitive
+"Please submit your assignment today",Non-Sensitive
+"The weather is pleasant today",Non-Sensitive
+"Let us discuss the project in class",Non-Sensitive
+"Customer email is priya@gmail.com",Sensitive
+"The students are preparing for exams",Non-Sensitive
+"Confidential customer details must be protected",Sensitive
+"Employee personal information is restricted",Sensitive
+"Please protect the bank account information",Sensitive
+"The customer email address is confidential",Sensitive
+"Private phone numbers should not be shared",Sensitive
+"Send the salary details to the manager",Sensitive
+"Patient medical records are private",Sensitive
+"Customer payment information is confidential",Sensitive
+"Personal identification details must be secured",Sensitive
+"Do not disclose confidential business information",Sensitive
+"We have a computer science class today",Non-Sensitive
+"The students are playing cricket",Non-Sensitive
+"Please attend the meeting at ten",Non-Sensitive
+"I enjoy learning Python programming",Non-Sensitive
+"The library closes in the evening",Non-Sensitive
+"We are preparing for the college event",Non-Sensitive
+"The weather is sunny this morning",Non-Sensitive
+"Please complete your project assignment",Non-Sensitive
+"Our team discussed the presentation",Non-Sensitive
+"Tomorrow is a holiday for students",Non-Sensitive

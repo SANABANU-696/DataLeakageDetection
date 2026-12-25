@@ -11,3 +11,6 @@ venv/
 
 # Temporary files
 *.log
+
+# SQLite database
+*.db

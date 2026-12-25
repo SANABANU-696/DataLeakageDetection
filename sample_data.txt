@@ -1,0 +1,5 @@
+Customer Name: Rahul
+Email: rahul@example.com
+Mobile: 9876543210
+
+Meeting scheduled for tomorrow.
